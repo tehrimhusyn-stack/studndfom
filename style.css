@@ -1,0 +1,15 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 100px;
+    background-color: beige;
+    text-align: center;
+}
+input{
+    padding: 8px;
+
+}
+button{
+    background-color: blue;
+    color: white;
+    border:none;
+}
